@@ -26,10 +26,15 @@ body{
 	font-size: 3vw;
 }
 
-#t1,#t2{
+#t1,#t2,#t3{
 	font-size: 1vw;
 }
 
 #t1{
 	margin-top: 3vw;
+}
+
+#t3{
+	margin-top: 3vw;
+	text-align: justify;
 }
