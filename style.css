@@ -31,10 +31,17 @@ body{
 }
 
 #t1{
-	margin-top: 3vw;
+	margin-top: 5%;
 }
 
 #t3{
-	margin-top: 3vw;
+	margin-top: 5%;
 	text-align: justify;
+}
+
+#im1{
+	margin-top: 5%;
+	margin-left: 40%;
+	width: 20%;
+	height: 20%;
 }
